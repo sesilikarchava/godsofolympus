@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — Divine Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+
+<main class="auth-screen">
+    <div class="auth-visual">
+        <img src="https://i.pinimg.com/1200x/e8/18/22/e818223858ecbeab276bd8e122efb2b6.jpg" alt="Mount Olympus">
+        <div class="auth-visual-shade"></div>
+        <a href="index.html" class="brand auth-brand">DIVINE<span>ARCHIVE</span></a>
+        <div class="auth-visual-text">
+            <p class="eyebrow">THE ARCHIVE IS WAITING</p>
+            <h1>RETURN<br>TO THE<br><em>LEGENDS.</em></h1>
+            <span>YOUR JOURNEY CONTINUES HERE.</span>
+        </div>
+        <span class="auth-visual-number">001 / 007</span>
+    </div>
+
+    <div class="auth-panel">
+        <a href="index.html" class="auth-back">← BACK TO DISCOVER</a>
+        <div class="auth-panel-content">
+            <div class="section-kicker"><span>MEMBER ACCESS</span> / 001</div>
+            <h2>Welcome<br><em>back.</em></h2>
+            <p>Enter your details to return to the Divine Archive.</p>
+
+            <form class="demo-form">
+                <label for="login-email">EMAIL ADDRESS</label>
+                <input id="login-email" type="email" placeholder="name@example.com" required>
+
+                <label for="login-password">PASSWORD</label>
+                <div class="password-wrap">
+                    <input id="login-password" type="password" placeholder="Your password" required>
+                    <button type="button" class="password-toggle" data-target="login-password">SHOW</button>
+                </div>
+
+                <button class="auth-submit" type="submit">ENTER THE ARCHIVE <span>↗</span></button>
+            </form>
+
+            <div class="auth-divider"><span>NEW TO THE ARCHIVE?</span></div>
+            <a href="signup.html" class="auth-secondary">CREATE AN ACCOUNT ↗</a>
+            <p class="auth-small">By continuing, you agree to use this demo website responsibly.</p>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

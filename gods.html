@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Gods — Divine Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">DIVINE<span>ARCHIVE</span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="nav-menu">
+        <a href="index.html">Discover</a>
+        <a class="active" href="gods.html">The Gods</a>
+        <a href="myths.html">Myths & Legends</a>
+        <a href="underworld.html">Underworld</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-account" href="login.html">ENTER ↗</a>
+    </nav>
+    <button class="theme-toggle" aria-label="Toggle theme">☼</button>
+</header>
+
+<main>
+    <section class="archive-hero">
+        <div class="archive-hero-text">
+            <div class="section-kicker"><span>ARCHIVE 001</span> / THE DIVINE COLLECTION</div>
+            <h1>THE<br><em>IMMORTALS.</em></h1>
+            <p>Not merely gods. Forces of nature, symbols of power and characters in stories that shaped the ancient world.</p>
+        </div>
+        <div class="archive-hero-photo">
+            <img src="https://i.pinimg.com/736x/6a/f0/6f/6af06f4cdee2fb7b0cc87f8219177d2e.jpg" alt="Athena">
+            <span>FIG. 01 — ATHENA / GODDESS OF WISDOM</span>
+        </div>
+        <div class="archive-vertical">OLYMPUS / THE DIVINE ORDER</div>
+    </section>
+
+    <section class="gods-introduction section-wrap">
+        <div class="section-kicker"><span>01</span> THE OLYMPIAN ORDER</div>
+        <div class="gods-intro-grid">
+            <h2>Twelve gods.<br><em>One mountain.</em></h2>
+            <div>
+                <p>
+                    The Olympians were the principal deities of ancient Greek
+                    religion and mythology. They were believed to reside on
+                    Mount Olympus, where they governed different parts of the
+                    universe and influenced the lives of mortals.
+                </p>
+                <p>
+                    Their stories are full of alliances, rivalries, complicated
+                    relationships and conflicts that reveal the unpredictable
+                    nature of divine power.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="god-directory section-wrap">
+        <div class="section-heading">
+            <div>
+                <div class="section-kicker"><span>02</span> SEARCH THE COLLECTION</div>
+                <h2>The divine <em>directory.</em></h2>
+            </div>
+            <span class="directory-count">12 OLYMPIAN DEITIES</span>
+        </div>
+
+        <div class="directory-controls">
+            <input type="search" id="godSearch" placeholder="Search a deity...">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">ALL</button>
+                <button class="filter-btn" data-filter="olympian">OLYMPIANS</button>
+                <button class="filter-btn" data-filter="other">OTHER FIGURES</button>
+            </div>
+        </div>
+
+        <div class="directory-grid" id="godDirectory">
+            <article class="directory-card" data-category="other" data-name="circe">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/c7/1d/b7/c71db7b50dd48b5f9e5ba5f23b1023d7.jpg" alt="Zeus"><span>001</span></div>
+                <div class="directory-info"><p>LAND / ENCHANTMENT</p><h3>CIRCE</h3><span>THE QUEEN OF SORCERY. TURNS MEN INTO PIGS</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="hera">
+                <div class="directory-photo"><img src="https://i.pinimg.com/1200x/9a/90/91/9a90912c6626e372a1ce2a0b19361255.jpg" alt="Hera"><span>002</span></div>
+                <div class="directory-info"><p>MARRIAGE / FAMILY</p><h3>HERA</h3><span>QUEEN OF THE GODS</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="poseidon">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/a5/73/a0/a573a09f83dbc4c2c185351b70b84069.jpg" alt="Poseidon"><span>003</span></div>
+                <div class="directory-info"><p>SEA / EARTHQUAKES</p><h3>POSEIDON</h3><span>RULER OF THE SEAS</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="demeter">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/57/a6/cc/57a6cc0c2ad443bdf643c0be006532e4.jpg" alt="Demeter"><span>004</span></div>
+                <div class="directory-info"><p>HARVEST / AGRICULTURE</p><h3>DEMETER</h3><span>GODDESS OF HARVEST</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="athena">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/62/8b/1d/628b1d9ca9667819a819514b972f6ceb.jpg" alt="Athena"><span>005</span></div>
+                <div class="directory-info"><p>WISDOM / STRATEGY</p><h3>ATHENA</h3><span>GODDESS OF WISDOM</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="apollo">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/58/c7/04/58c7041123e2927a21dec771d07968da.jpg" alt="Apollo"><span>006</span></div>
+                <div class="directory-info"><p>MUSIC / PROPHECY</p><h3>APOLLO</h3><span>GOD OF MUSIC AND LIGHT</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="artemis">
+                <div class="directory-photo"><img src="https://i.pinimg.com/1200x/1d/29/36/1d29362524740e2e4b9d31ff4fb141b4.jpg" alt="Artemis"><span>007</span></div>
+                <div class="directory-info"><p>HUNT / WILDERNESS</p><h3>ARTEMIS</h3><span>GODDESS OF THE HUNT</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="ares">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/bc/40/48/bc4048764a4ce20045589e77ca5e8e3d.jpg" alt="Ares"><span>008</span></div>
+                <div class="directory-info"><p>WAR / CONFLICT</p><h3>ARES</h3><span>GOD OF WAR</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="aphrodite">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/11/2a/dd/112add33df3e1f2c6d99ceb0ea5b361f.jpg" alt="Aphrodite"><span>009</span></div>
+                <div class="directory-info"><p>LOVE / BEAUTY</p><h3>APHRODITE</h3><span>GODDESS OF LOVE</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="hephaestus">
+                <div class="directory-photo"><img src="https://i.pinimg.com/1200x/5d/40/1f/5d401f2e66294297bc4bc18772c0b4b2.jpg" alt="Hephaestus"><span>010</span></div>
+                <div class="directory-info"><p>FIRE / CRAFT</p><h3>HEPHAESTUS</h3><span>DIVINE CRAFTSMAN</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="hermes">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/4e/c1/31/4ec1310e22b81ced9c6e87e2ce1b5df1.jpg" alt="Hermes"><span>011</span></div>
+                <div class="directory-info"><p>MESSENGER / TRAVEL</p><h3>HERMES</h3><span>MESSENGER OF THE GODS</span></div>
+            </article>
+            <article class="directory-card" data-category="olympian" data-name="dionysus">
+                <div class="directory-photo"><img src="https://i.pinimg.com/1200x/22/f3/1d/22f31decc1601b2bc6798fc4eb989511.jpg" alt="Dionysus"><span>012</span></div>
+                <div class="directory-info"><p>THEATRE / FESTIVAL</p><h3>DIONYSUS</h3><span>GOD OF WINE AND THEATRE</span></div>
+            </article>
+            <article class="directory-card" data-category="other" data-name="hades">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/ed/1b/de/ed1bdeaacf219dc3a0f446203f129940.jpg" alt="Hades"><span>013</span></div>
+                <div class="directory-info"><p>UNDERWORLD / DEAD</p><h3>HADES</h3><span>RULER OF THE UNDERWORLD</span></div>
+            </article>
+            <article class="directory-card" data-category="other" data-name="persephone">
+                <div class="directory-photo"><img src="https://i.pinimg.com/736x/f6/6a/82/f66a82c72d02953d63e80a40f355a4c6.jpg" alt="Persephone"><span>014</span></div>
+                <div class="directory-info"><p>SPRING / UNDERWORLD</p><h3>PERSEPHONE</h3><span>QUEEN OF THE UNDERWORLD</span></div>
+            </article>
+        </div>
+        <p class="no-results" id="noGods">No deities found. Try another search.</p>
+    </section>
+
+    <section class="symbol-section">
+        <div class="symbol-copy">
+            <div class="section-kicker"><span>03</span> LANGUAGE OF THE DIVINE</div>
+            <h2>EVERY GOD<br>HAS A <em>SIGN.</em></h2>
+            <p>Symbols were essential to the identity of the gods. They represented their powers, stories and connection to the natural world.</p>
+        </div>
+        <div class="symbol-grid">
+            <div><span>♜</span><h3>TRIDENT</h3><p>Poseidon</p></div>
+            <div><span>✦</span><h3>LIGHTNING</h3><p>Zeus</p></div>
+            <div><span>◉</span><h3>OWL</h3><p>Athena</p></div>
+            <div><span>♡</span><h3>DOVE</h3><p>Aphrodite</p></div>
+        </div>
+    </section>
+
+    <section class="family-section section-wrap">
+        <div class="section-kicker"><span>04</span> DIVINE RELATIONSHIPS</div>
+        <h2>A FAMILY OF <em>LEGENDS.</em></h2>
+        <p class="family-intro">The gods were connected through generations of complicated family relationships.</p>
+        <div class="family-tree">
+            <div class="tree-node main-node">CRONUS <small>TITAN</small></div>
+            <div class="tree-line"></div>
+            <div class="tree-children">
+                <div class="tree-node">ZEUS</div>
+                <div class="tree-node">POSEIDON</div>
+                <div class="tree-node">HADES</div>
+                <div class="tree-node">HERA</div>
+                <div class="tree-node">DEMETER</div>
+                <div class="tree-node">HESTIA</div>
+            </div>
+            <p class="tree-note">Simplified family overview. Greek myths contain different versions of divine genealogies.</p>
+        </div>
+    </section>
+
+    <section class="god-spotlight">
+        <img src="https://i.pinimg.com/736x/f6/c6/80/f6c680716f6a5de82aa1d7f3518a1acb.jpg" alt="nyx">
+        <div class="god-spotlight-content">
+            <div class="section-kicker"><span>05</span> GOD IN FOCUS</div>
+            <p class="eyebrow">MOTHER OF DARKNESS</p>
+            <h2>NYX.</h2>
+            <p>Nyx was so powerful that even Zeus feared making her angry. She was one of the first beings in Greek mythology.</p>
+            <a href="myths.html" class="underlined-link">EXPLORE RELATED MYTHS ↗</a>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <a class="brand" href="index.html">DIVINE<span>ARCHIVE</span></a>
+    <p>ANCIENT STORIES. ETERNAL LEGENDS.</p>
+    <div><a href="index.html">HOME</a><a href="myths.html">MYTHS</a><a href="contact.html">CONTACT</a></div>
+    <small>© 2026 DIVINE ARCHIVE</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

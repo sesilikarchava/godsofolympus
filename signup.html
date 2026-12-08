@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up — Divine Archive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page signup-page">
+
+<main class="auth-screen">
+    <div class="auth-visual">
+        <img src="https://i.pinimg.com/736x/ad/93/0e/ad930eb35e99227a6f7544f436b50876.jpg" alt="Athena">
+        <div class="auth-visual-shade"></div>
+        <a href="index.html" class="brand auth-brand">DIVINE<span>ARCHIVE</span></a>
+        <div class="auth-visual-text">
+            <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+            <h1>YOUR<br>PLACE IN<br><em>HISTORY.</em></h1>
+            <span>DISCOVER THE STORIES THAT SHAPED THE WORLD.</span>
+        </div>
+        <span class="auth-visual-number">002 / 007</span>
+    </div>
+
+    <div class="auth-panel">
+        <a href="index.html" class="auth-back">← BACK TO DISCOVER</a>
+        <div class="auth-panel-content">
+            <div class="section-kicker"><span>JOIN THE COLLECTION</span> / 002</div>
+            <h2>Begin your<br><em>journey.</em></h2>
+            <p>Create an account to become part of the Divine Archive.</p>
+
+            <form class="demo-form">
+                <label for="signup-name">FULL NAME</label>
+                <input id="signup-name" type="text" placeholder="Your name" required>
+
+                <label for="signup-email">EMAIL ADDRESS</label>
+                <input id="signup-email" type="email" placeholder="name@example.com" required>
+
+                <label for="signup-password">CREATE PASSWORD</label>
+                <div class="password-wrap">
+                    <input id="signup-password" type="password" placeholder="At least 6 characters" minlength="6" required>
+                    <button type="button" class="password-toggle" data-target="signup-password">SHOW</button>
+                </div>
+
+                <label class="terms-label"><input type="checkbox" required> I agree to the demo website terms.</label>
+
+                <button class="auth-submit" type="submit">CREATE ACCOUNT <span>↗</span></button>
+            </form>
+
+            <div class="auth-divider"><span>ALREADY A MEMBER?</span></div>
+            <a href="login.html" class="auth-secondary">SIGN IN ↗</a>
+            <p class="auth-small">This is a front-end demonstration. No account will actually be created.</p>
+        </div>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
